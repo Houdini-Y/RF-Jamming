@@ -31,7 +31,7 @@ An ESP32-based dual-transceiver 2.4 GHz RF , open-source BLE and Bluetooth jamme
 ---
 ## Pinout
 
-![[Wiring.png]]
+![](Wiring.png)
 ### Left NRF24 — HSPI bus
 
 | NRF24 | ESP32         |
